@@ -1,0 +1,9 @@
+.gradle/
+build/
+run/
+.idea/
+*.iml
+*.class
+__pycache__/
+torcherino-7.6.jar
+asm-debug-all-5.2.jar

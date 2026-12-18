@@ -1,0 +1,17 @@
+{
+  "result": {
+    "item": "torcherino:blockdoublecompressedtorcherino"
+  },
+  "pattern": [
+    "TTT",
+    "TTT",
+    "TTT"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "group": "torcherino:blockdoublecompressedtorcherino",
+  "key": {
+    "T": {
+      "item": "torcherino:blockcompressedtorcherino"
+    }
+  }
+}
